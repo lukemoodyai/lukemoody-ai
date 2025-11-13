@@ -1,0 +1,53 @@
+site_name: LukeMoody.ai
+site_url: https://lukemoody.ai
+site_description: AI Product Manager | 20 years in program + creative operations | Building with AI
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.expand
+    - navigation.sections
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.annotate
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - attr_list
+  - md_in_html
+
+extra_css:
+  - assets/css/extra.css
+
+nav:
+  - Home: index.md
+  - Journey: journey.md
+  - Projects: projects.md
+  - Playbooks & Notes: playbooks.md
+  - Speaking & Community: speaking.md
+  - Contact: contact.md
+
+plugins:
+  - search
+
+copyright: Copyright &copy; 2025 Luke Moody
+
